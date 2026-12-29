@@ -1,0 +1,11 @@
+torch
+numpy
+pillow
+scikit-learn
+joblib
+fastapi
+uvicorn
+xgboost
+pandas
+pytest
+httpx

@@ -1,0 +1,1 @@
+{"name":"server","scripts":{"start":"node server.js","test":"node --test"},"dependencies":{"express":"^4.21.0","mongoose":"^8.6.0"}}
